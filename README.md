@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/nit-rourkela-resume-template?ref=github)
 
-![NIT Rourkela Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c0-ac13-770d-ab81-b9def3523642/1796793880056.webp)
+![NIT Rourkela Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257c0-ac13-770d-ab81-b9def3523642/1796793880056.webp)
 
 [Download the sample PDF](nit-rourkela-resume-template.pdf)
 
